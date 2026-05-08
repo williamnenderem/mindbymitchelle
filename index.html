@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude AI Mastery — Digital Marketing Curriculum</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<nav class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-badge">Agency Training</div>
+    <h2>Claude AI<br>Mastery</h2>
+    <p>Digital Marketing Freelancers · 8 Modules</p>
+  </div>
+  <div class="sidebar-nav">
+    <div class="nav-section-label">Overview</div>
+    <a href="#overview" class="nav-item active" onclick="setActive(this)">
+      <div class="num">⌂</div> Introduction
+    </a>
+    <a href="#learning-path" class="nav-item" onclick="setActive(this)">
+      <div class="num">↗</div> Learning Path
+    </a>
+    <div class="nav-section-label">Modules</div>
+    <a href="#mod1" class="nav-item" onclick="setActive(this)"><div class="num">1</div> Meet Claude</a>
+    <a href="#mod2" class="nav-item" onclick="setActive(this)"><div class="num">2</div> Prompt Engineering</a>
+    <a href="#mod3" class="nav-item" onclick="setActive(this)"><div class="num">3</div> Research & Intel</a>
+    <a href="#mod4" class="nav-item" onclick="setActive(this)"><div class="num">4</div> Creative Strategy</a>
+    <a href="#mod5" class="nav-item" onclick="setActive(this)"><div class="num">5</div> Performance Analysis</a>
+    <a href="#mod6" class="nav-item" onclick="setActive(this)"><div class="num">6</div> Media Planning</a>
+    <a href="#mod7" class="nav-item" onclick="setActive(this)"><div class="num">7</div> Automation & Tools</a>
+    <a href="#mod8" class="nav-item" onclick="setActive(this)"><div class="num">8</div> Junior Buyer Track</a>
+    <div class="nav-section-label">Resources</div>
+    <a href="#checklist" class="nav-item" onclick="setActive(this)"><div class="num">✓</div> Progress Checklist</a>
+    <a href="#prompt-library" class="nav-item" onclick="setActive(this)"><div class="num">📁</div> Prompt Library</a>
+    <a href="#tips" class="nav-item" onclick="setActive(this)"><div class="num">★</div> Pro Tips</a>
+  </div>
+  <div class="progress-bar-wrap">
+    <p>Your Progress</p>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-text" id="progressText">0 / 32 items</div>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- HERO -->
+  <header class="hero" id="overview">
+    <div class="hero-kicker">Agency Internal Training Program · 2025 Edition</div>
+    <h1>Claude AI <span>Mastery</span><br>for Digital Marketers</h1>
+    <p class="hero-sub">Go from zero experience to confident daily Claude user — and accelerate your path from Assistant to Junior Media Buyer.</p>
+    <div class="hero-pills">
+      <span class="pill">Taboola</span><span class="pill">Outbrain</span><span class="pill">MediaGo</span>
+      <span class="pill">Google Discovery</span><span class="pill">Facebook</span><span class="pill">TikTok</span>
+      <span class="pill">LinkedIn</span><span class="pill">Pinterest</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">8<span>×</span></div><div class="stat-label">Modules</div></div>
+      <div class="stat"><div class="stat-num">50<span>+</span></div><div class="stat-label">Ready-to-use Prompts</div></div>
+      <div class="stat"><div class="stat-num">30<span>d</span></div><div class="stat-label">Action Plan</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Daily Use Cases</div></div>
+    </div>
+  </header>
+
+  <!-- LEARNING PATH -->
+  <section class="section" id="learning-path">
+    <div class="section-header">
+      <div class="section-num" style="background:var(--blue)">↗</div>
+      <div class="section-title-wrap">
+        <h2>The 8-Module Learning Path</h2>
+        <div class="meta">Complete in order — each module builds on the last</div>
+      </div>
+    </div>
+
+    <div class="module-grid">
+      <div class="module-card" onclick="location.href='#mod1'">
+        <div class="card-module-label">Module 01</div>
+        <div class="card-title">Meet Claude — Your AI Co-Pilot</div>
+        <div class="card-desc">What Claude is, how it thinks, what it can and cannot do, and how to start your first productive conversation.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod2'">
+        <div class="card-module-label">Module 02</div>
+        <div class="card-title">Prompt Engineering Fundamentals</div>
+        <div class="card-desc">Writing prompts that get accurate, useful results every time using the 4-part formula.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod3'">
+        <div class="card-module-label">Module 03</div>
+        <div class="card-title">Research & Competitive Intelligence</div>
+        <div class="card-desc">Use Claude to analyze competitors, trends, and platform specs faster than manual research.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod4'">
+        <div class="card-module-label">Module 04</div>
+        <div class="card-title">Creative Ad Strategy & Copywriting</div>
+        <div class="card-desc">Brief Claude for ad headlines, angles, and full creative frameworks across all platforms.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod5'">
+        <div class="card-module-label">Module 05</div>
+        <div class="card-title">Analyzing Creative Performance</div>
+        <div class="card-desc">Make sense of CTR, CVR, and creative fatigue data with Claude as your analyst.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod6'">
+        <div class="card-module-label">Module 06</div>
+        <div class="card-title">Media Planning & Dashboards</div>
+        <div class="card-desc">Build media plans, campaign architectures, reports, and dashboard templates with Claude.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod7'">
+        <div class="card-module-label">Module 07</div>
+        <div class="card-title">Automation & Tools Discovery</div>
+        <div class="card-desc">Find tools, build workflows, and write simple automations — no coding experience needed.</div>
+      </div>
+      <div class="module-card" onclick="location.href='#mod8'" style="border-color: var(--orange)">
+        <div class="card-module-label" style="color:var(--orange)">Module 08 — Final</div>
+        <div class="card-title">From Assistant to Junior Media Buyer</div>
+        <div class="card-desc">Strategy, communication, portfolio, and career growth — the complete integration module.</div>
+      </div>
+    </div>
+
+    <table class="journey-table">
+      <thead>
+        <tr><th>Module</th><th>Title</th><th>Duration</th><th>Key Outcome</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>01</td><td>Meet Claude</td><td>60 min</td><td>Start and guide any Claude conversation confidently</td></tr>
+        <tr><td>02</td><td>Prompt Engineering</td><td>90 min</td><td>Write a structured prompt that gets professional results first try</td></tr>
+        <tr><td>03</td><td>Research & Intel</td><td>75 min</td><td>Produce a platform intelligence brief in 15 minutes</td></tr>
+        <tr><td>04</td><td>Creative Strategy</td><td>90 min</td><td>Generate a full creative brief + ad copy set in one session</td></tr>
+        <tr><td>05</td><td>Performance Analysis</td><td>75 min</td><td>Write a professional performance analysis report in 20 minutes</td></tr>
+        <tr><td>06</td><td>Media Planning</td><td>90 min</td><td>Produce a structured media plan draft ready for senior review</td></tr>
+        <tr><td>07</td><td>Automation & Tools</td><td>90 min</td><td>Plan and build a workflow automation with no prior coding knowledge</td></tr>
+        <tr><td>08</td><td>Junior Buyer Track</td><td>120 min</td><td>Deliver senior-quality campaign work independently with Claude</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- MODULE 1 -->
+  <section class="section" id="mod1">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div class="section-title-wrap">
+        <h2>Meet Claude — Your AI Co-Pilot</h2>
+        <div class="meta"><span>⏱ 60 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 01</div>
+          <h3>Meet Claude — Your AI Co-Pilot</h3>
+        </div>
+        <div class="duration-badge">⏱ 60 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Understand what Claude AI is, how it differs from a search engine, what it can and cannot do, and how to start your first productive conversation.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>What is Claude AI? (Large Language Model, not a search engine)</li>
+            <li>How Claude generates responses — and why it sometimes gets things wrong</li>
+            <li>Key capabilities: writing, analysis, research, planning, coding basics</li>
+            <li>Important limitations: no real-time data, no session memory by default, hallucinations</li>
+            <li>Setting up your Claude workspace and understanding the interface</li>
+            <li>The art of conversation: how to follow up, correct, and refine responses</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"I'm a new digital marketing assistant. Explain what you can help me with in my job."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"What are 3 things you can do well and 3 things I should NOT rely on you for?"<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"What's the difference between you and a Google search? Give me a simple example."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Pretend you are my senior media buyer mentor. I'm going to ask you questions and I want honest, direct feedback."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Open Claude and have a 15-minute free conversation about your role. Ask it to describe your job back to you, then correct anything it gets wrong. Notice how it adjusts based on your feedback.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can start, guide, and correct a Claude conversation — and know when to trust it vs. when to verify it independently.</div>
+        </div>
+      </div>
+    </div>
+    <div class="callout orange">
+      <div class="callout-title">🚫 Common Mistakes to Avoid in Module 1</div>
+      <ul>
+        <li>Treating Claude like Google — it doesn't browse the internet in real time</li>
+        <li>Accepting the first answer without asking follow-up questions</li>
+        <li>Not providing context — always tell Claude your role, platform, and goal</li>
+        <li>Expecting it to remember your last conversation — it starts fresh each session</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MODULE 2 -->
+  <section class="section" id="mod2">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div class="section-title-wrap">
+        <h2>Prompt Engineering Fundamentals</h2>
+        <div class="meta"><span>⏱ 90 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 02</div>
+          <h3>Prompt Engineering Fundamentals</h3>
+        </div>
+        <div class="duration-badge">⏱ 90 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Learn the structure of a great prompt so Claude consistently gives you accurate, actionable results — not vague or generic responses.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>The 4-part prompt formula: Role + Context + Task + Format</li>
+            <li>Why specificity wins: vague prompts = vague answers</li>
+            <li>Using examples to guide Claude (few-shot prompting)</li>
+            <li>Asking Claude to think step-by-step (chain-of-thought prompting)</li>
+            <li>Iterating: how to improve any answer with one follow-up message</li>
+            <li>Saving and reusing your best prompts as a personal prompt library</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"Act as a senior media buyer at a performance marketing agency. I run native ads on Taboola for an e-commerce brand. Write 5 ad headlines for a weight loss supplement targeting women 35–55 in the US. Format as a numbered list with a note on the angle used."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"My CTR dropped 40% this week on Outbrain. Think step by step about the most common reasons this happens and what I should check first."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Here is my current ad headline: 'Buy Now and Save.' Rewrite it 3 ways — one emotional, one curiosity-driven, one urgency-based. Explain each."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I'm going to give you a bad prompt. Tell me how to make it better: 'Write me an ad.'"<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Take 3 prompts you would normally Google or ask a colleague. Rewrite each using the Role + Context + Task + Format formula. Run them in Claude and compare the quality of responses.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can write a structured prompt for any marketing task and get a professional-quality response on the first try.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout blue">
+      <div class="callout-title">🔑 The Golden Prompt Formula</div>
+    </div>
+
+    <div class="formula-grid">
+      <div class="fh">Element</div><div class="fh">What to Write</div><div class="fh">Example</div>
+      <div class="fc elem">🎭 Role</div><div class="fc">Who Claude should be</div><div class="fc example">"Act as a performance marketing strategist..."</div>
+      <div class="fc elem even">📋 Context</div><div class="fc even">Your situation / platform</div><div class="fc example even">"I run Taboola native ads for a finance brand targeting US adults 40+"</div>
+      <div class="fc elem">✏️ Task</div><div class="fc">Exactly what you need</div><div class="fc example">"Write 5 ad headlines using curiosity angles"</div>
+      <div class="fc elem even">📐 Format</div><div class="fc even">How to present the answer</div><div class="fc example even">"Numbered list, include 1 sentence explaining the angle for each"</div>
+    </div>
+  </section>
+
+  <!-- MODULE 3 -->
+  <section class="section" id="mod3">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div class="section-title-wrap">
+        <h2>Research & Competitive Intelligence</h2>
+        <div class="meta"><span>⏱ 75 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 03</div>
+          <h3>Research & Competitive Intelligence</h3>
+        </div>
+        <div class="duration-badge">⏱ 75 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Use Claude to research platforms, analyze audience behavior, evaluate competitors, and identify trends — faster than manual research.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>Researching native ad platforms: Taboola, Outbrain, MediaGo, Google Discovery</li>
+            <li>Social platform intelligence: Facebook, TikTok, LinkedIn, Pinterest ad formats and best practices</li>
+            <li>Asking Claude to summarize platform specs, CPM benchmarks, and targeting options</li>
+            <li>Competitive analysis: breaking down competitor ad angles and messaging frameworks</li>
+            <li>Industry and audience research: understanding buyer psychology by vertical</li>
+            <li>Compiling research into structured briefs Claude can help you write</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"Compare Taboola and Outbrain native advertising platforms. For each: typical CPM range, best-performing verticals, audience targeting options, and creative format specs. Format as a comparison table."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I'm running a campaign on Google Discovery for a travel brand. What audience segments and creative formats typically perform best? Give me 5 actionable insights."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Act as a competitor analyst. Based on what you know about direct-response Facebook advertising, what are the top 5 creative angles used for personal finance products? Give an example headline for each."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"What are the key differences between advertising to users on TikTok vs. LinkedIn for a B2B software product? What creative approach works best on each?"<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Choose one platform you work with. Ask Claude to produce a platform intelligence brief: audience, formats, best practices, and 3 campaign angles. Use it as a reference doc.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can produce a professional research brief for any platform in under 15 minutes using Claude.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 4 -->
+  <section class="section" id="mod4">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <div class="section-title-wrap">
+        <h2>Creative Ad Strategy & Copywriting</h2>
+        <div class="meta"><span>⏱ 90 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 04</div>
+          <h3>Creative Ad Strategy & Copywriting</h3>
+        </div>
+        <div class="duration-badge">⏱ 90 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Use Claude as your creative partner to develop ad angles, write compelling copy, and build full creative strategy frameworks for any platform.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>Creative angles: curiosity, fear, transformation, social proof, authority, urgency</li>
+            <li>Briefing Claude properly for ad copy: audience, offer, USP, tone, platform</li>
+            <li>Writing headlines, primary text, descriptions, and CTAs for native and social</li>
+            <li>Creating creative variations for A/B testing</li>
+            <li>Developing full creative frameworks: hook, story, offer, CTA</li>
+            <li>Adapting copy across platforms: Taboola vs. TikTok vs. LinkedIn</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"I'm running native ads on Taboola for a health supplement brand. Target: US women 45–65, interested in wellness. Offer: 3-bottle bundle for $79. Write 6 headline variations: 2 curiosity, 2 transformation, 2 social proof. Keep each under 60 characters."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Write a Facebook ad for a home insurance comparison tool. Primary text (2–3 sentences), headline (5 words max), and description (1 sentence). Use a fear-then-relief angle. Audience: US homeowners 30–55."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Create a TikTok ad script for a fitness app targeting Gen Z. Format: [Hook – 3 sec], [Problem – 5 sec], [Solution – 7 sec], [CTA – 3 sec]. Tone: casual, energetic, relatable."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I need to A/B test my current ad. My control headline is: 'Cut Your Energy Bill in Half.' Generate 4 test variants — keep the core message but try different angles."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Pick one active or recent campaign. Using Claude, generate a full creative brief: audience insight, 3 angles, 2 headlines per angle, and a recommended A/B test plan.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can produce a complete creative brief and ad copy set for any platform in one Claude session.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout yellow">
+      <div class="callout-title">📌 Creative Angles Quick Reference</div>
+      <ul>
+        <li><strong>Curiosity:</strong> "The One Thing Most Homeowners Miss About Their Insurance..."</li>
+        <li><strong>Transformation:</strong> "How I Went from $0 to 6 Figures in 90 Days"</li>
+        <li><strong>Social Proof:</strong> "47,000 People Use This Tool to Track Their Investments"</li>
+        <li><strong>Fear/Urgency:</strong> "Why Waiting Another Year Could Cost You $12,000"</li>
+        <li><strong>Authority:</strong> "Backed by Harvard Research: The Sleep Method That Actually Works"</li>
+        <li><strong>Contrast:</strong> "Why Smart Investors Are Ignoring the Stock Market Right Now"</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MODULE 5 -->
+  <section class="section" id="mod5">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <div class="section-title-wrap">
+        <h2>Analyzing Creative Performance</h2>
+        <div class="meta"><span>⏱ 75 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 05</div>
+          <h3>Analyzing Creative Performance</h3>
+        </div>
+        <div class="duration-badge">⏱ 75 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Use Claude to interpret performance data, identify winning creative patterns, diagnose underperformers, and make data-informed optimization decisions.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>Key metrics: CTR, CPC, CVR, CPA, ROAS, frequency, creative fatigue</li>
+            <li>How to feed data to Claude: pasting tables, describing results, uploading CSVs</li>
+            <li>Pattern recognition: what separates winning creatives from losers</li>
+            <li>Diagnosing creative fatigue and knowing when to refresh</li>
+            <li>Building a creative performance analysis framework</li>
+            <li>Writing performance summaries and recommendations for media buyers</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"Here is my Taboola performance data for the last 7 days [paste table]. Analyze the top 3 and bottom 3 performing headlines. What patterns do you see? What should I pause and what should I scale?"<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"My CTR is 0.08% on Outbrain but the industry benchmark for my vertical (health) is 0.15%. What are 5 possible causes and how should I diagnose each?"<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I have a Facebook creative that started with a 3.5% CTR but dropped to 0.9% over 4 weeks. Audience size: 2 million. Walk me through the creative fatigue analysis and what I should do next."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Act as a performance analyst. Write a weekly creative performance summary for a media buyer. I'll paste in the data. Format: key wins, key issues, top recommendation for each platform."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Take last week's performance data from any platform. Paste it into Claude with context (platform, vertical, objective) and ask for a full analysis + top 3 recommendations. Compare Claude's output with your own interpretation.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can write a professional performance analysis report using Claude in 20 minutes or less.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 6 -->
+  <section class="section" id="mod6">
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <div class="section-title-wrap">
+        <h2>Media Planning & Dashboards</h2>
+        <div class="meta"><span>⏱ 90 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 06</div>
+          <h3>Media Planning & Dashboards</h3>
+        </div>
+        <div class="duration-badge">⏱ 90 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Use Claude to assist in building media plans, structuring campaign architectures, preparing budget allocations, and designing dashboard templates.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>What a media plan contains: objectives, audience, channels, budget, timeline, KPIs</li>
+            <li>Asking Claude to draft a media plan outline from a client brief</li>
+            <li>Budget allocation frameworks: how to distribute spend across channels</li>
+            <li>Building a campaign architecture: account structure, ad sets, targeting layers</li>
+            <li>Designing dashboard layouts: what to track, how to visualize it</li>
+            <li>Translating data into weekly reporting narratives for clients or managers</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"A DTC e-commerce client has $15,000/month to spend on paid media. Goal: acquire customers with a target CPA of $45. Products: home fitness equipment. Audience: US adults 25–50. Draft a media plan across Facebook, Google Discovery, and Taboola. Include budget split rationale."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Design a campaign account structure for a Taboola native campaign. Brand: online education. Offer: free webinar. Audiences to test: interest, lookalike, retargeting. Format as a text hierarchy diagram."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"What KPIs should be on a weekly paid media dashboard for an agency managing 8 clients across native and social? List the metrics, group by category, and suggest how to visualize each one."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Turn this data into a weekly report narrative I can send to my media buyer: [paste numbers]. Tone: professional but direct. Highlight wins, issues, and next steps."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Draft a mock media plan using Claude for a hypothetical client in a vertical you know. Include objective, channels, $10K budget split, KPIs, and 2-week timeline. Format it cleanly enough to present.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can produce a structured, professional media plan draft in one Claude session ready for review by a senior buyer.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 7 -->
+  <section class="section" id="mod7">
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <div class="section-title-wrap">
+        <h2>Automation & Tools Discovery</h2>
+        <div class="meta"><span>⏱ 90 minutes</span></div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 07</div>
+          <h3>Automation & Tools Discovery</h3>
+        </div>
+        <div class="duration-badge">⏱ 90 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Use Claude to identify automation opportunities, find the right tools for agency workflows, and write basic automations — even without coding experience.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>Identifying repetitive tasks that can be automated (reporting, data pulls, creative uploads)</li>
+            <li>Asking Claude to recommend tools: analytics, automation, creative, ad management</li>
+            <li>Introduction to no-code automation: Zapier, Make (Integromat), n8n</li>
+            <li>Using Claude to write Google Sheets formulas and basic scripts</li>
+            <li>Prompt-to-dashboard: generating chart configs and Looker Studio layouts</li>
+            <li>Building a personal system: prompt library, templates, SOPs</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"I spend 2 hours every Monday pulling performance data from Taboola, Outbrain, and Facebook into a spreadsheet. What automation tools and approaches could reduce this to 15 minutes? Give me 3 practical options with pros and cons."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Write a Google Sheets formula that calculates ROAS (revenue divided by ad spend) and flags any row where ROAS drops below 2.0 in red. Explain each part of the formula."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Recommend 5 tools an assistant digital marketer should know for: creative testing, performance reporting, competitor ad intelligence, and workflow automation. For each: name, use case, free vs. paid, and a 1-sentence reason to use it."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I want to build a Zapier automation that: (1) gets notified when a Google Sheet row changes, (2) sends a Slack message with the updated data. Walk me through how to set this up step by step."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Activity</div>
+          <div class="lesson-content">Map out 3 repetitive tasks in your current workflow. For each, ask Claude: "How would you automate this?" Select one and build a simple automation or formula this week.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can identify, plan, and partially build workflow automations using Claude — with no prior coding or automation experience.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULE 8 -->
+  <section class="section" id="mod8">
+    <div class="section-header">
+      <div class="section-num" style="background:var(--orange)">8</div>
+      <div class="section-title-wrap">
+        <h2>From Assistant to Junior Media Buyer</h2>
+        <div class="meta"><span>⏱ 120 minutes</span> &nbsp; Final Module</div>
+      </div>
+    </div>
+    <div class="lesson-block">
+      <div class="lesson-header">
+        <div class="lesson-header-left">
+          <div class="module-tag">Module 08 · Final</div>
+          <h3>From Assistant to Junior Media Buyer</h3>
+        </div>
+        <div class="duration-badge">⏱ 120 minutes</div>
+      </div>
+      <div class="lesson-body">
+        <div class="lesson-row">
+          <div class="lesson-label">🎯 Objective</div>
+          <div class="lesson-content">Consolidate all skills. Use Claude as a strategic partner for end-to-end campaign work — and position yourself for promotion to Junior Media Buyer.</div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label">📚 Topics</div>
+          <div class="lesson-content"><ul>
+            <li>The Junior Media Buyer mindset: owning outcomes, not just tasks</li>
+            <li>Using Claude to prepare for client or manager meetings</li>
+            <li>Briefing Claude to think like a strategist, not just an executor</li>
+            <li>Building your personal Claude prompt library for daily use</li>
+            <li>Creating a portfolio piece: full campaign brief assisted by Claude</li>
+            <li>How to explain Claude's role in your work: transparency and attribution</li>
+            <li>Staying current: Claude updates and emerging AI tools</li>
+          </ul></div>
+        </div>
+        <div class="lesson-row">
+          <div class="lesson-label" style="background:var(--blue-light);color:var(--blue)">💬 Try These Prompts</div>
+          <div class="lesson-content">
+            <div class="prompt-item" onclick="copyPrompt(this)">"Act as my career coach. I'm an assistant digital marketer looking to become a junior media buyer. Based on the skills I'll describe, tell me what gaps I need to close and give me a 30-day action plan."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I have a meeting with a media buyer tomorrow to discuss last week's campaign performance. Help me prepare: what questions should I be ready to answer, what data should I have ready, and what recommendations should I bring?"<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"Build me a complete campaign brief template I can reuse for any client. Include: business objective, target audience, platforms, creative strategy, budget framework, KPIs, and testing plan."<span class="copy-hint">click to copy</span></div>
+            <div class="prompt-item" onclick="copyPrompt(this)">"I want to create a personal prompt library for my daily work. Suggest 10 prompt templates — 2 each for: research, copywriting, performance analysis, media planning, and automation. Format each with a title and fill-in-the-blank structure."<span class="copy-hint">click to copy</span></div>
+          </div>
+        </div>
+        <div class="lesson-row activity-row">
+          <div class="lesson-label">🛠 Final Project</div>
+          <div class="lesson-content">Create your final project: a full campaign brief for a real or mock client, produced with Claude's help. Include: platform selection rationale, audience, creative angles, budget split, KPIs, and a performance analysis framework. Present it to your media buyer.</div>
+        </div>
+        <div class="lesson-row outcome-row">
+          <div class="lesson-label">✅ Outcome</div>
+          <div class="lesson-content">You can independently produce senior-quality campaign work using Claude — and you're ready to take on Junior Media Buyer responsibilities.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section class="section" id="checklist">
+    <div class="section-header">
+      <div class="section-num" style="background:var(--green)">✓</div>
+      <div class="section-title-wrap">
+        <h2>Master Progress Checklist</h2>
+        <div class="meta">Check off items as you complete them — progress saves automatically</div>
+      </div>
+    </div>
+
+    <div id="checklistContainer"></div>
+  </section>
+
+  <!-- PROMPT LIBRARY -->
+  <section class="section" id="prompt-library">
+    <div class="section-header">
+      <div class="section-num" style="background:var(--navy-mid)">📁</div>
+      <div class="section-title-wrap">
+        <h2>Quick-Reference Prompt Library</h2>
+        <div class="meta">Click any prompt to copy it — customize the bracketed parts for your campaign</div>
+      </div>
+    </div>
+
+    <div class="prompt-lib-grid">
+      <div class="prompt-lib-card">
+        <div class="plc-header blue">🔍 Research Prompts</div>
+        <div class="plc-body">
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Platform Brief</div>
+            <div class="pt-text">"Give me a platform intelligence brief for [PLATFORM]. Include: audience demographics, ad formats, targeting options, average CPM range for [VERTICAL], and 3 creative best practices. Format as structured sections."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Competitor Analysis</div>
+            <div class="pt-text">"Analyze the most common ad angles used by direct-response advertisers in the [VERTICAL] space on [PLATFORM]. Give me 5 angles with an example headline for each."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Audience Research</div>
+            <div class="pt-text">"Describe the psychology of [TARGET AUDIENCE] when it comes to [PRODUCT CATEGORY]. What fears, desires, and objections drive their decisions? How should ads speak to them?"</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="prompt-lib-card">
+        <div class="plc-header orange">✍️ Copywriting Prompts</div>
+        <div class="plc-body">
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Headlines</div>
+            <div class="pt-text">"Write [N] ad headlines for [PRODUCT/SERVICE]. Target audience: [AUDIENCE]. Platform: [PLATFORM]. Angles: [ANGLES]. Keep each under [CHARACTER LIMIT]. Format as a numbered list with the angle labeled."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Full Ad Copy</div>
+            <div class="pt-text">"Write a complete ad for [PLATFORM]. Product: [PRODUCT]. Audience: [AUDIENCE]. Objective: [GOAL]. Include: primary text, headline, description, and CTA. Tone: [TONE]."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">A/B Variants</div>
+            <div class="pt-text">"My control headline is: '[HEADLINE].' Generate 4 test variants — keep the core message but test different angles. Label each variant's angle."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="prompt-lib-card">
+        <div class="plc-header green">📊 Analysis Prompts</div>
+        <div class="plc-body">
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Performance Review</div>
+            <div class="pt-text">"Here is my [PLATFORM] performance data for [DATE RANGE]: [PASTE DATA]. Analyze the top and bottom performers. Identify patterns. Give me 3 actionable recommendations."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Fatigue Diagnosis</div>
+            <div class="pt-text">"My [CREATIVE TYPE] on [PLATFORM] started at [CTR]% but dropped to [CTR]% over [TIME]. Audience size: [SIZE]. Walk me through a creative fatigue diagnosis and next steps."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Weekly Report</div>
+            <div class="pt-text">"Turn this data into a weekly report narrative for my media buyer: [PASTE DATA]. Format: key wins, key issues, top recommendation per platform. Tone: professional and direct."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="prompt-lib-card">
+        <div class="plc-header navy">🗺 Planning Prompts</div>
+        <div class="plc-body">
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Media Plan</div>
+            <div class="pt-text">"Draft a media plan for a [VERTICAL] brand with $[BUDGET]/month. Goal: [OBJECTIVE] with a target CPA of $[CPA]. Platforms: [PLATFORMS]. Audience: [AUDIENCE]. Include budget split with rationale."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Campaign Architecture</div>
+            <div class="pt-text">"Design a campaign account structure for [PLATFORM]. Brand: [BRAND]. Offer: [OFFER]. Audiences to test: [AUDIENCES]. Format as a clear hierarchy."</div>
+          </div>
+          <div class="prompt-template" onclick="copyPrompt(this)">
+            <div class="pt-label">Dashboard KPIs</div>
+            <div class="pt-text">"What KPIs should be on a weekly paid media dashboard for [AGENCY TYPE] managing [N] clients? Group by category and suggest visualization types for each metric."</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRO TIPS -->
+  <section class="section" id="tips">
+    <div class="section-header">
+      <div class="section-num" style="background:#ca8a04">★</div>
+      <div class="section-title-wrap">
+        <h2>Pro Tips & 30-Day Action Plan</h2>
+        <div class="meta">Daily habits that separate good Claude users from great ones</div>
+      </div>
+    </div>
+
+    <div class="do-dont">
+      <div class="do-card">
+        <div class="dd-title">✅ Best Practices — DO</div>
+        <ul class="dd-list">
+          <li>Always give Claude your role at the start of a new session</li>
+          <li>Use "Think step by step" for complex analysis questions</li>
+          <li>Ask Claude to critique its own answer: "What's missing from this?"</li>
+          <li>Save every great prompt to your personal library immediately</li>
+          <li>Use Claude to proofread and improve your own writing before sending</li>
+          <li>Ask: "What 3 questions should I be asking about this topic?"</li>
+        </ul>
+      </div>
+      <div class="dont-card">
+        <div class="dd-title">❌ Common Pitfalls — DON'T</div>
+        <ul class="dd-list">
+          <li>Never paste confidential client data — use anonymized/mock data</li>
+          <li>Always verify statistics and benchmarks Claude gives you</li>
+          <li>Don't ask Claude about events after its training data cutoff</li>
+          <li>Don't use Claude's output as final copy without human review</li>
+          <li>Don't rely on Claude alone for final budget decisions</li>
+          <li>Don't skip the Format part of your prompt — it matters a lot</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Syne',sans-serif;font-size:18px;font-weight:800;color:var(--navy);margin:32px 0 16px;">Your 30-Day Action Plan</h3>
+
+    <table class="data-table">
+      <thead><tr><th>Week</th><th>Focus</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Week 1</strong></td>
+          <td>Complete Modules 1–2. Have 3 work conversations with Claude every day. Build your prompt library foundation (10 prompts).</td>
+        </tr>
+        <tr>
+          <td><strong>Week 2</strong></td>
+          <td>Complete Modules 3–4. Use Claude for all research and copywriting tasks at work. Produce one creative brief with Claude.</td>
+        </tr>
+        <tr>
+          <td><strong>Week 3</strong></td>
+          <td>Complete Modules 5–6. Analyze last week's campaign data with Claude. Draft a media plan. Write one weekly report narrative.</td>
+        </tr>
+        <tr>
+          <td><strong>Week 4</strong></td>
+          <td>Complete Modules 7–8. Automate one task. Build your 10-prompt library. Create your portfolio campaign brief. Present to your team.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="quote-banner">
+      <blockquote>You are not replacing your judgment with AI —<br><span>you are multiplying it.</span></blockquote>
+      <p>Claude is your co-pilot. You are the pilot.</p>
+    </div>
+  </section>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ Prompt copied to clipboard!</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
